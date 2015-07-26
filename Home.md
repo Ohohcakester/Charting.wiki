@@ -3,9 +3,10 @@ How To Use
 
 Note: I am still in the middle of setting up / cleaning up this wiki.
 
-This page explains some of the key functions of this set of scripts.
-See Script Info for more information by file.
-The other sections explain the individual components of the set of scripts.
+* This page explains some of the key functions of this set of scripts.
+* See **Script Info** for more information by file.
+* See **Dependencies** for a list of dependencies.
+* The other sections explain the individual components of the set of scripts.
 
 
 How to read a data file
