@@ -5,9 +5,13 @@ Dependencies required to be installed:
 * Python 3.4
   - the current python version I am using. [older versions may work, dunno]
 * matplotlib
-  - used to plot graphs in python
+  - used to plot graphs in python. Very useful library.
 * rpy2
-  - used to call r functions from python
+  - used to call r functions from python. Currently used only for similarity measures.
+* pyswarm (Optional)
+  - used for weight optimisation in *weightoptimisation.py* (Particle Swarm Optimisation)
+* scipy (Optional)
+  - used for polynomial/cubic spline curve fitting in *curvefitting.py*
 
 ## R
 * R 3.2.0
