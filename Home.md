@@ -1,12 +1,36 @@
 How To Use
 ===========
 
-Note: I am still in the middle of setting up / cleaning up this wiki.
+* See the **Script Info** page for a short description of what each python script does.
+    - It is also a good summary of all the features of this set of scripts.
+* See the **Dependencies** page for a list of dependencies.
 
-* This page explains some of the key functions of this set of scripts.
-* See **Script Info** for more information by file.
-* See **Dependencies** for a list of dependencies.
-* The other sections explain the individual components of the set of scripts.
+The main file is **analyse.py**. It is used to call the other python scripts.
+The main function in *analyse.py* looks like this:
+```
+def main():
+    choice = 1
+
+    options = {
+        0:runTests,
+        1:runDataSelect,
+        2:runVisualise,
+        3:weightoptimisation.optimise,
+        4:findDoubleTops,
+        5:viewGraph,
+    }
+    options[choice]()
+```
+By setting the **choice** variable, we can choose which function we want to run.
+
+We can then run *analyse.py* directly:
+```
+python analyse.py
+```
+
+For a further explanation on what these options are, look under the section **"How to analyse a data file"**.
+
+For a summary of all the features in this set of scripts, refer to the **Script Info** page.
 
 
 How to read a data file
