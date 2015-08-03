@@ -55,7 +55,7 @@ To use conditionData, instead of calling groupUp, we call `groupWithConditionDat
 
 ##### Example Usage
 ```python
-import parameters, grouping, similarity
+import parameters, grouping, similarity, dataselect
 
 # Read file (parameters.py)
 data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
