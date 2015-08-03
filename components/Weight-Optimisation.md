@@ -19,7 +19,7 @@ The algorithms to use in the optimisation are chosen in the variable *algosToTes
 To run the weight optimisation, call the *optimise()* function in `weightoptimisation.py`.
 
 ##### Example Usage
-```
+```python
 import weightoptimisation
 
 weightoptimisation.optimise()
@@ -37,7 +37,7 @@ The function `weightDataFun(data)` is generated from the decorator function `wei
 #### Weight Dictionary
 A **Weight Dictionary** is a dictionary (parameterName => weight).
 This is an example of a weight dictionary:
-```
+```python
 {
     'Close': 0.5
     'RatioClose': 0.1

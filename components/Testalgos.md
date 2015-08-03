@@ -29,7 +29,7 @@ The results are printed.
 
 
 ##### Example Usage
-```
+```python
 import testalgos
 
 compareAlgorithms('data_/F_5_NETWORKS_INC.csv')
@@ -44,7 +44,7 @@ The parameter testCases is a dictionary `{companyName => group index list}` that
 Refer to *testcases.txt* for more information on test cases.
 
 ##### Example Usage
-```
+```python
 import testcollection, testalgos
 
 testCases = testcollection.readTests('dtf')

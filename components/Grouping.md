@@ -28,7 +28,7 @@ groupUp returns a list of groups. The indexes of the groups in the list is impor
 The default behaviour of groupUp is to make groups of size `groupSize = 75` (endIndex - startIndex = 75), starting at the start of each month (the first available day in the first 7 days of the month) 
 
 ##### Example Usage
-```
+```python
 import parameters, grouping, similarity
 
 # Read file (parameters.py)

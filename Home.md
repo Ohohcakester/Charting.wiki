@@ -7,7 +7,7 @@ How To Use
 
 The main file is **analyse.py**. It is used to call the other python scripts.
 The main function in *analyse.py* looks like this:
-```
+```python
 def main():
     choice = 1
 
@@ -36,8 +36,8 @@ For a summary of all the features in this set of scripts, refer to the **Script 
 How to read a data file
 ===========
 ChartingAI understands the following .csv format for data files:
+##### filename: COMPANY_NAME.csv
 ```
-filename: COMPANY_NAME.csv
 Date,Low,High,Close,Open,Volume
 2011/05/26,18.08000,19.97000,19.64000,18.13000,862300
 2011/05/27,19.16000,19.88000,19.69000,19.74000,503600
@@ -50,7 +50,7 @@ Call the function `readFile(fileName)` in parameters.py to read a file into pyth
 `readFile(fileName)` returns `(data, headers)`,
 
 where `data` is a dictionary in the following format:
-```
+```python
 {
     'Low': [18.08, 19.16, 17.36, ...]
     'High': [19.97, 19.88, 17.89, ...]
@@ -59,7 +59,7 @@ where `data` is a dictionary in the following format:
 }
 ```
 and headers is a list in the following format:
-```
+```python
 ['Low', 'High', 'Close', ...]
 ```
 

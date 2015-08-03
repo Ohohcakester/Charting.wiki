@@ -44,7 +44,7 @@ The main function used in dataselect.py is `findmatches(data, groups, choice = N
 - **choice** is an optional parameter to choose which data selection method to use. If not specified, it defaults to the default choice `defaultChoice` specified in *dataselect.py*
 
 ##### Example Usage
-```
+```python
 import parameters, grouping, dataselect, display
 
 # Read file (parameters.py)
@@ -116,7 +116,7 @@ To read test cases, simply call the function `readTests(chooseCollection = None)
 - For example, running `readTests('fyh')` will return the test collection for Five-Years High gorups.
 
 ##### Example Usage
-```
+```python
 import testcollection, testalgos
 
 testCases = testcollection.readTests('dtf')
@@ -127,7 +127,7 @@ testalgos.compareAlgorithmsWithData(testCases)
 The return value a dictionary of testcases (fileName : groupIndexList), where fileName is the name of the file (company) used, and groupIndexList is the list of group indexes in the test case for that file.
 
 For example, the above test cases will be returned in the following dictionary:
-```
+```python
 {
     'ACCELR8_TECHNOLOGY_CORP': [57, 68]
     'ACCLAIM_ENTERTAINMENT_INC': [10]
@@ -135,7 +135,7 @@ For example, the above test cases will be returned in the following dictionary:
 }
 ```
 An example usage of this testcases dictionary is in *testalgos.py*, in the function `compareAlgorithmsWithData(testCases)`.
-```
+```python
 testCases = testcollection.readTests()
 testalgos.compareAlgorithmsWithData(testCases)
 ```

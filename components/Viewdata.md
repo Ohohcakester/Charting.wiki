@@ -13,7 +13,7 @@ Running Commands
 ------------
 In the code, the commands are defined in the dictionary `commands`, near the bottom of the file.
 For example, the definition for the 'load' command looks like this:
-```
+```python
 'load': (getCompany, 'Load data, headers from a file (company)')
 ```
 The load function accepts 1 parameter, the company name.

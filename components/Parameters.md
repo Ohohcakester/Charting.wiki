@@ -8,7 +8,7 @@ Each parameter corresponds to a list.
 
 
 ##### Example Usage
-```
+```python
 import parameters
 
 # Read file (parameters.py)
@@ -18,7 +18,7 @@ print(data)
 
 As explained in howtouse.txt, the main function called in parameters.py is `parameters.readFile(fileName)`. This function takes in a filename as a string, and reads the data from the file into a dictionary containing each of the parameters.
 For example:
-```
+```python
 data =
 {
     'Low': [18.08, 19.16, 17.36, ...]

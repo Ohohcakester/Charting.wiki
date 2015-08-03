@@ -15,7 +15,7 @@ The main function to be called in *tradingmeasures.py* is `computeWithFunOn(sour
 - *Returns:* The amount of **return** (money earned as a ratio to the starting money **1**).
 
 ##### Example Usage
-```
+```python
 import parameters, grouping, similarity
 
 # Read file (parameters.py)

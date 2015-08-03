@@ -9,7 +9,7 @@ The main function you can run in similarity.py is `compute(group1, group2)`.
 An alternative is to call `computeWith(group1, group2, normalizeFuns, measureFun)` instead, where you specify your own normalisation functions and similarity measure.
 
 ##### Example Usage
-```
+```python
 import parameters, grouping, similarity
 
 # Read file (parameters.py)
