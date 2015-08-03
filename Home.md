@@ -1,9 +1,9 @@
 How To Use
 ===========
 
-* See the **Script Info** page for a short description of what each python script does.
+* See the [Script Info](../Script-Info) page for a short description of what each python script does.
     - It is also a good summary of all the features of this set of scripts.
-* See the **Dependencies** page for a list of dependencies.
+* See the [Dependencies](../Dependencies) page for a list of dependencies.
 
 The main file is **analyse.py**. It is used to call the other python scripts.
 The main function in *analyse.py* looks like this:
@@ -30,7 +30,7 @@ python analyse.py
 
 For a further explanation on what these options are, look under the section **"How to analyse a data file"**.
 
-For a summary of all the features in this set of scripts, refer to the **Script Info** page.
+For a summary of all the features in this set of scripts, refer to the [Script Info](../Script-Info) page.
 
 
 How to read a data file
@@ -91,13 +91,13 @@ Please refer to the
 Do note that "data" refers to the dictionary format defined above.
 We can do the following:
 * Test algorithm effectiveness on data (by computing Lp Score, Rank Score, Average Return etc)
-    - Refer to documentation Testalgos.md
+    - Refer to documentation [TestAlgos](../Testalgos)
     - This uses testalgos.py
 * (DataSelect) Group up the data, and filter out groups (by index) that match a condition, (e.g. double tops filtered, break five years high)
-    - Refer to documentation Dataselect.md
+    - Refer to documentation [Dataselect-and-Testcases](../Dataselect-and-Testcases)
     - This uses dataselect.py
 * Weight Optimisation (to determine the best selection of parameters (e.g. close))
-    - Refer to documentation Weight-Optimisation.md
+    - Refer to documentation [Weight-Optimisation](../Weight-Optimisation)
     - This uses weightoptimisation.py
 * Visualise Graphs
     - There are multiple visualisations that can be run.
@@ -111,41 +111,41 @@ Other Parts of the documentation to refer to
 ===========
 Parameters
 -----------
-- refer to Parameters.md
+- refer to [Parameters](../Parameters)
 - Explains how parameters.py parses and converts data read from a text file into usable data for your algorithm.
 - Explains how additional parameters can be created out of existing parameters.
 
 Similarity
 -----------
-- refer to Similarity.md
+- refer to [Similarity](../Similarity)
 - Explains how Similarity algorithms are called
 - Explains the use of normalisation functions to normalise data before running similarity computations.
 
 Grouping
 -----------
-- refer to Grouping.md
+- refer to [Grouping](../Grouping)
 - Explains how the grouping system works, and what are "test cases", which depends on groups.
 
 Test Cases (Related to Grouping)
 -----------
-- refer to Dataselect-and-Testcases.md
+- refer to [Dataselect-and-Testcases](../Dataselect-and-Testcases)
 - Explains how test cases are generated and used.
 
 Trading Measures
 -----------
-- refer to Trading-Measures.md
+- refer to [Trading-Measures](../Trading-Measures)
 - Explains how Trading Measures are used to compute returns.
 - Explains the two different types of trading measures.
 
 Verification
 -----------
-- refer to Verification.md
+- refer to [Verification](../Verification)
 - Explains how the entire verification system works.
 - Verification is more stringent, more correct test of the trading algorithms' effectiveness.
 
 Viewing Data
 -----------
-- refer to Viewdata.md
+- refer to [Viewdata](../Viewdata)
 - Explains how to use the viewdata.py command line program.
 
 
