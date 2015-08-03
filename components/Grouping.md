@@ -52,6 +52,26 @@ To use conditionData, instead of calling groupUp, we call `groupWithConditionDat
 * conditions refers to a list of "condition" functions.
 * This returns groups with the 5th entry containing conditionData.
 
+
+##### Example Usage
+```python
+import parameters, grouping, similarity
+
+# Read file (parameters.py)
+data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
+# Group up data (grouping.py)
+groups = grouping.groupWithConditionData(dataselect.conditionBreakHigh, 
+                                        dataselect.conditionDoubleTops,
+                                        dataselect.conditionDoubleTopsFiltered)(data, data['Close'])
+# Compute similarity score between the first and third groups. (similarity.py)
+score = similarity.computeWith(groups[0], groups[2], [similarity.byMean], similarity.tsdist('sts'))
+print(score)
+```
+
+#grouping.redefineGroupingConditions(dataselect.conditionBreakHigh, dataselect.conditionDoubleTops, dataselect.conditionDoubleTopsFiltered)
+
+```
+
 conditionData is represented by a tuple of boolean values. The boolean value at index i is True when the group meets condition i, and False when it doesn't.
 
 If the regular `groupUp()` function is used, conditionData defaults to an empty tuple `()`.
