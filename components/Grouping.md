@@ -8,22 +8,23 @@ Refer to the definition of a "group" in the glossary in *Home.md*.
 - The default group size used is **75**. To change this value, modify *groupSize* it in *constants.py*.
 - Also, please change the value of **ma** in *constants.py* as well if you change *groupSize*.
 
-A group is in the form (startindex, endindex, data, index, conditionData)
-- *startindex* refers to the starting point of the group
-- *endindex* refers to the ending point of the group
-- *data* is a sublist of the dataList, representing the entire group (i.e. `dataList[startIndex:endIndex]`)
-- *index* refers to the index of the group, in the list of groups output by the `groupUp` function.
-- *conditionData* will be explained below in its own section.
+A group is in the form `(startindex, endindex, data, index, conditionData)`
+- **startindex** refers to the starting point of the group
+- **endindex** refers to the ending point of the group
+- **data** is a sublist of the dataList, representing the entire group (i.e. `dataList[startIndex:endIndex]`)
+- **index** refers to the index of the group, in the list of groups output by the `groupUp` function.
+- **conditionData** will be explained below in its own section.
 
 groupUp(data, dataList)
 -------------
-- *data* is the full data dictionary (which we use to extract the date etc)
-- *dataList* is the dataList you want to group (e.g. `data['Close']`)
+To group up a dataList into groups, use the function `groupUp(data, dataList)`.
+- **data** is the full data dictionary (which we use to extract the date etc)
+- **dataList** is the dataList you want to group (e.g. `data['Close']`)
 
-There is also an optional parameter, *minDay*, which indicates the first date to be considered in the grouping.
+There is also an optional parameter, **minDay**, which indicates the first date to be considered in the grouping.
 i.e. the data will be considered from day *minDay* onwards.
 
-groupUp returns a list of groups. The indexes of the groups in the list is important.
+*groupUp* returns a list of groups. The indexes of the groups in the list is important.
 
 The default behaviour of groupUp is to make groups of size `groupSize = 75` (endIndex - startIndex = 75), starting at the start of each month (the first available day in the first 7 days of the month) 
 
