@@ -8,7 +8,7 @@ To do this, we compute a linear weighted sum of the various parameters, and atte
 
 i.e.
 * We are given an objective function `f: dataList -> utility score`.
-* And we are given multiple dataLists `D1, D2, ... Dn`. (in mathemtical terms, each `Di` can be seen as a vector)
+* And we are given multiple dataLists `D1, D2, ... Dn`. (in mathematical terms, each `Di` can be seen as a vector)
 * We want to find the values of `w1, w2, ... wn` that maximises `f(w1D1 + w2D2 + ... + wnDn)`.
 
 Particle Swarm Optimisation from the `pyswarm` module is used for the weight optimisation process.
@@ -17,6 +17,13 @@ The parameters to optimise are configured in the variable *parametersToOptimise*
 The algorithms to use in the optimisation are chosen in the variable *algosToTest*. The average score of the algorithms is used as the utility value to be maximised.
 
 To run the weight optimisation, call the *optimise()* function in `weightoptimisation.py`.
+
+##### Example Usage
+```
+import weightoptimisation
+
+weightoptimisation.optimise()
+```
 
 
 How it Works

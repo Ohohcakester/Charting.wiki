@@ -7,6 +7,15 @@ Each parameter corresponds to a list.
 - Examples are 'Close', 'Open', etc.
 
 
+##### Example Usage
+```
+import parameters
+
+# Read file (parameters.py)
+data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
+print(data)
+```
+
 As explained in howtouse.txt, the main function called in parameters.py is `parameters.readFile(fileName)`. This function takes in a filename as a string, and reads the data from the file into a dictionary containing each of the parameters.
 For example:
 ```

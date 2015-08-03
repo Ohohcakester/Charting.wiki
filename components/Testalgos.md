@@ -28,6 +28,12 @@ Tests all the algorithms in the dictionary "algosToTest", using the company stoc
 The results are printed.
 
 
+##### Example Usage
+```
+import testalgos
+
+compareAlgorithms('data_/F_5_NETWORKS_INC.csv')
+```
 
 compareAlgorithmsWithData(testCases)
 --------------
@@ -37,6 +43,13 @@ For example, we can run the algorithm tests on all double-top groups.
 The parameter testCases is a dictionary `{companyName => group index list}` that is the output of the function *readTests()* from *testcollection.py*.
 Refer to *testcases.txt* for more information on test cases.
 
+##### Example Usage
+```
+import testcollection, testalgos
+
+testCases = testcollection.readTests('dtf')
+testalgos.compareAlgorithmsWithData(testCases)
+```
 
 
 RankScore computation

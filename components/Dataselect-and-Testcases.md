@@ -7,6 +7,7 @@ For example, the set of test cases *doubletopsfiltered.txt* is the set of all gr
 
 We use *dataselect.py* to generate test cases,
 and we use *testcollection.py* to load test cases.
+See the sections **Generating Test Cases with dataselect.py** and **Loading test cases with testcollection.py** for more information on how to create / load test cases.
 
 #### Test cases look like this:
 ```
@@ -41,6 +42,22 @@ The main function used in dataselect.py is `findmatches(data, groups, choice = N
 - **data** is the data dictionary
 - **groups **is the list of groups derived from grouping.py
 - **choice** is an optional parameter to choose which data selection method to use. If not specified, it defaults to the default choice `defaultChoice` specified in *dataselect.py*
+
+##### Example Usage
+```
+import parameters, grouping, dataselect, display
+
+# Read file (parameters.py)
+data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
+# Group up data (grouping.py)
+groups = grouping.groupUp(data, data['Close'])
+# Dataselect to filter test cases (dataselect.py)
+matches = dataselect.findMatches(data, groups)
+# Print group attributes (display.py)
+for group in matches:
+    display.printgroupattrs(group, data['Date'])
+```
+
 
 The `findmatches` function returns a list of matching groups. To see how this data can be extracted, refer to the function `runDataSelectOn(fileName)` in *analyse.py*. This function prints the results to standard output, which can be output to an external file.
 
@@ -97,6 +114,14 @@ To read test cases, simply call the function `readTests(chooseCollection = None)
 - If the variable **chooseCollection** is not specified, the collection `defaultCollection` will be used.
 - The possible collections to choose from are specified in the dictionary `testCollectionChoices`. The keys of the dictionary are merely identifiers for the collections. Set *chooseCollection* to one of these identifiers to use that test case.
 - For example, running `readTests('fyh')` will return the test collection for Five-Years High gorups.
+
+##### Example Usage
+```
+import testcollection, testalgos
+
+testCases = testcollection.readTests('dtf')
+testalgos.compareAlgorithmsWithData(testCases)
+```
 
 ### Return Value
 The return value a dictionary of testcases (fileName : groupIndexList), where fileName is the name of the file (company) used, and groupIndexList is the list of group indexes in the test case for that file.

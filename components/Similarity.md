@@ -8,6 +8,19 @@ The main function you can run in similarity.py is `compute(group1, group2)`.
 `compute(group1, group2)` uses the default similarity measure and normalisation function defined at the bottom of the *similarity.py* file.
 An alternative is to call `computeWith(group1, group2, normalizeFuns, measureFun)` instead, where you specify your own normalisation functions and similarity measure.
 
+##### Example Usage
+```
+import parameters, grouping, similarity
+
+# Read file (parameters.py)
+data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
+# Group up data (grouping.py)
+groups = grouping.groupUp(data, data['Close'])
+# Compute similarity score between the first and third groups, using byMean normalisation and STS distance. (similarity.py)
+score = similarity.computeWith(groups[0], groups[2], [similarity.byMean], similarity.tsdist('sts'))
+print(score)
+```
+
 A similarity computation uses two main components:
 1. Normalisation functions
 2. A similarity measure

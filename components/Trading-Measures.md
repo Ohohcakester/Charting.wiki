@@ -8,13 +8,30 @@ The main idea behind Trading Measures is using the amount of money earned to tes
 Now using the predicted array **S**, we create a trading strategy (generally a memo of which days to buy and when to sell), and then apply this trading strategy to the actual array **T** to see how much money we have managed to earn. Generally, the more money earned, the more accurate (or useful) the prediction is.
 
 ### computeWithFunOn
-The main function to be called in *tradingmeasures.py* is `computeWithFunOn(sourceData, targetData, policyFun, preprocessFun = None)`.
+The main function to be called in *tradingmeasures.py* is `computeWithFunOn(sourceData, targetData, policyFun)`.
 - *sourceData* refers to the predicted stock prices during the time interval.
 - *targetData* refers to the actual stock prices during the time interval.
 - *policyFun* is the **Trading Measure** used to create a set of buy and sell points from *sourceData*.
-- *preprocessFun* is an optional parameter. It is a function that preprocesses the *sourceData* before applying *policyFun* to it. If it is not set, no preprocessing is done.
 - *Returns:* The amount of **return** (money earned as a ratio to the starting money **1**).
 
+##### Example Usage
+```
+import parameters, grouping, similarity
+
+# Read file (parameters.py)
+data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
+# Group up data (grouping.py)
+groups = grouping.groupUp(data, data['Close'])
+
+# Suppose that we want to predict the values of data['Close'][150:225]
+# Somehow make 10 predictions, 'prediction1, ... prediction10' of the values. (Each prediction is of length 75) And we store these predictions in a list "predictions".
+predictions = getPredictions(data, groups) #somehow
+
+# Use the "sellOrKeep" trading policy to compute the result.
+# As sellOrKeep accepts only one dataList instead of 10, we average them first.
+meanPrediction = tradingmeasure.averageData(predictions)
+money = tradingmeasure.computeWithFunOn(meanPrediction, data['Close'][150:225], tradingmeasure.sellOrKeep)
+```
 
 ### computeReturnForFullyKnownData
 This is a function designed to test the theoretical effectiveness of the **Trading Measure** iteself. It is the same as running `computewithFunOn`, except that we set `sourceData = targetData`, in other words, we have a perfect prediction. We then use this to compute the amount of return.

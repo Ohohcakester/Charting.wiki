@@ -27,6 +27,18 @@ groupUp returns a list of groups. The indexes of the groups in the list is impor
 
 The default behaviour of groupUp is to make groups of size `groupSize = 75` (endIndex - startIndex = 75), starting at the start of each month (the first available day in the first 7 days of the month) 
 
+##### Example Usage
+```
+import parameters, grouping, similarity
+
+# Read file (parameters.py)
+data, headers = parameters.readFile('data_/F_5_NETWORKS_INC.csv')
+# Group up data (grouping.py)
+groups = grouping.groupUp(data, data['Close'])
+# Compute similarity score between the first and third groups. (similarity.py)
+score = similarity.computeWith(groups[0], groups[2], [similarity.byMean], similarity.tsdist('sts'))
+print(score)
+```
 
 
 conditionData
