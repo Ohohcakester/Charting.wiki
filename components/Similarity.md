@@ -22,6 +22,7 @@ print(score)
 ```
 
 A similarity computation uses two main components:
+
 1. Normalisation functions
 2. A similarity measure
 
