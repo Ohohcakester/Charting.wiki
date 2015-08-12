@@ -2,6 +2,7 @@ Test Algos
 ============
 This script is used to test algorithms.
 We test for three things:
+
 1. LpScore - How close, in terms of euclidean (LP-2) distance is the predicted value to the actual future data?
 2. RankScore - What is the ranking of the predicted group compared to other groups in terms of similarity to the actual future data?
 3. Money - Using a trading measure to earn money using the predicted data, how much money does it earn? (as a ratio to the starting amount)
@@ -55,6 +56,7 @@ testalgos.compareAlgorithmsWithData(testCases)
 RankScore computation
 ------------
 Note: const.ma is currently set to 4. (4 groups/months ahead)
+
 1. Start from target group (e.g. 121). Find the *<10>* closest groups by similarity. 
 2. For each of the *<10>* groups at index Gi, find the group at *index Pi = Gi + <const.ma>*. These are the predicted groups.
 3. Now rank all the groups by similarity to the group at the *target index + <const.ma>*.
