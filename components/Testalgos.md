@@ -7,7 +7,21 @@ We test for three things:
 2. RankScore - What is the ranking of the predicted group compared to other groups in terms of similarity to the actual future data?
 3. Money - Using a trading measure to earn money using the predicted data, how much money does it earn? (as a ratio to the starting amount)
 
+The main function to be run is `compareAlgorithmsWithData(testCases)`. See the corresponding section below for an explanation and example.
+This function prints out test results to a text file. The name of the text file is defined at the top of *testalgos.py*, in the variable *testOutputFilename*.
 
+The output is in the following format (separated by tabs)
+```
+sts     8914.943219444027       18.989226519337016      1.088791001277005
+edr_025 9011.639569576166       26.152762430939223      1.019265775351916
+erp_01  9135.947140062055       24.10469613259669       1.0170952788828873
+```
+* The first column is the algorithm.
+* The second column is the LpScore.
+* The third column is the RankScore.
+* The fourth column is the Money earned.
+* (If there is a fifth column, it is the standard deviation of the money earned)
+ - This format is defined in the function `computeAverageResult(results)`, and can be changed by changing its return value.
 
 testAlgo(algo, target)
 --------------
@@ -20,6 +34,7 @@ target refers to the index of the group to test from.
 
 There are two other functions that can be called to run tests.
 
+##### Return Value
 The results are returned as a tuple `(LpScore, RankScore, Money)`
 
 
