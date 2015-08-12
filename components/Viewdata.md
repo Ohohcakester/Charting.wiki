@@ -25,6 +25,7 @@ load XETA_TECHNOLOGIES_INC.csv
 The Process
 ------------
 How to load and view the data you want:
+
 1. Use the **path** command to select the directory you want. (e.g. `path original`) to use the directory *data_*. Type an invalid directory to view the list of directories available.
 2. Use the **load** command to load the data file (company) you want. Now the data has been loaded into the program.
 3. To view the available parameters you can use, type **parameters**.
