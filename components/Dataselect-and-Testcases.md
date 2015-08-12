@@ -29,6 +29,7 @@ ACTIVCARD_CORP 21
 ```
 
 This format leaves only the useful information from the test cases:
+
 1. The company name
 2. The index of the group to use.
 
@@ -67,6 +68,7 @@ The choices are indexed by integer values, and each represents a different crite
 
 ### Dataselect Criteria
 When configuring the Dataselect Criteria, we set the following parameters:
+
 1. **criteriaFun**
     - The criteria function used to filter out groups that match a criteria.
     - an example is `breakHigh(0, 250)`
@@ -81,7 +83,8 @@ When configuring the Dataselect Criteria, we set the following parameters:
 
 ### Criteria Functions
 Groups can be filtered out using criteria functions. There are currently two types of criteria function:
-1. **Individual Criteria Functions
+
+1. **Individual Criteria Functions**
     - *Idea:* A filter criteria that operates per-group. Takes in a group individually, and decides whether or not to include it.
     - *Format:* `function(fulldata, startIndex, endIndex)`
     - where `startIndex`, `endIndex` refers to the indexes of the start, end points of the group.
