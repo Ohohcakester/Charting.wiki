@@ -50,6 +50,7 @@ Trading Measures
 As said before, a trading measure is a function that takes in a the predicted data, and returns a strategy. Given an interval of length *n*, generally a trading measure takes in a single list of predicted data of length *n* as its input. However, there are now also trading functions that take in multiple lists of predicted data, each of length *n*, to compute a strategy.
 
 As of now, there are three types of trading measure:
+
 1. Trading Measures: Using Multiple DataLists
     - Input a set of dataLists for sourceData
     - Outputs a set of buy and sell points
